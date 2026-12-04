@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nguyễn Thị Kim Oanh | Thực tập sinh Tester</title>
+<style>
+  :root { --ink:#172331; --accent:#164e63; --muted:#465363; --line:#cbd5e1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#e9eef2; color:var(--ink); font:13px/1.38 Arial, Helvetica, sans-serif; }
+  .cv { width:210mm; min-height:297mm; margin:24px auto; padding:15mm 17mm; background:white; box-shadow:0 4px 24px #00000018; }
+  header { padding-bottom:13px; border-bottom:2px solid var(--accent); }
+  h1 { margin:0; font-size:30px; line-height:1.12; letter-spacing:.4px; text-transform:uppercase; }
+  .position { margin:6px 0 9px; color:var(--accent); font-size:17px; font-weight:700; }
+  .contact { display:flex; flex-wrap:wrap; gap:3px 16px; font-size:12px; color:var(--muted); }
+  .contact a { color:var(--accent); text-decoration:none; overflow-wrap:anywhere; }
+  section { margin-top:11px; }
+  h2 { margin:0 0 7px; padding-bottom:4px; border-bottom:1px solid var(--line); font-size:14px; letter-spacing:1px; text-transform:uppercase; color:var(--accent); }
+  p { margin:0; }
+  .entry { margin-bottom:9px; break-inside:avoid; }
+  .entry:last-child { margin-bottom:0; }
+  .entry-heading { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  h3 { margin:0; font-size:14px; line-height:1.35; }
+  .meta { color:var(--muted); font-size:12px; margin-top:2px; }
+  ul { padding-left:17px; margin:5px 0 0; }
+  li { margin:2px 0; }
+  .skills { display:grid; grid-template-columns:145px 1fr; gap:5px 12px; margin:0; }
+  .skills dt { font-weight:700; }
+  .skills dd { margin:0; }
+  .toolbar { text-align:center; margin:16px; }
+  .toolbar button { font:inherit; font-weight:700; background:var(--accent); color:white; border:0; border-radius:6px; padding:10px 22px; cursor:pointer; }
+  @media screen and (max-width:800px) { .cv { width:100%; min-height:0; margin:0; padding:24px; box-shadow:none; } h1 { font-size:26px; } }
+  @media screen and (max-width:420px) { .skills { grid-template-columns:1fr; gap:3px; } .skills dd { margin-bottom:5px; } }
+  @page { size:A4; margin:0; }
+  @media print { html,body { background:white; margin:0; } .cv { width:210mm; min-height:0; margin:0; padding:15mm 17mm; box-shadow:none; } .toolbar { display:none; } section { break-inside:avoid; } * { -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
+</style>
+</head>
+<body>
+<div class="toolbar"><button type="button" onclick="window.print()">In / Lưu PDF</button></div>
+<main class="cv">
+  <header>
+    <h1>Nguyễn Thị Kim Oanh</h1>
+    <p class="position">Thực tập sinh Kiểm thử phần mềm (Tester / QA)</p>
+    <!-- Điền thông tin liên hệ của bạn tại đây. -->
+    <div class="contact">
+      <span>Hà Nội, Việt Nam</span>
+      <span>Điện thoại: [0376560581]</span>
+      <span>Email: [nguyenoanh2020ql@gmail.com]</span>
+      <span>GitHub: <a href="https://github.com/20233420-spec">github.com/20233420-spec</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Mục tiêu nghề nghiệp</h2>
+    <p>Sinh viên năm cuối ngành Công nghệ thông tin, mong muốn ứng tuyển vị trí Thực tập sinh Kiểm thử phần mềm. Có kiến thức về phân tích yêu cầu, thiết kế test case, kiểm thử chức năng và kiểm tra dữ liệu thông qua các đồ án học tập. Mong muốn tích lũy kinh nghiệm thực tế, nâng cao kỹ năng phát hiện và báo cáo lỗi, hướng tới trở thành một Tester chuyên nghiệp.</p>
+  </section>
+
+  <section>
+    <h2>Học vấn</h2>
+    <div class="entry">
+      <h3>Trường Đại học Công nghệ Đông Á</h3>
+      <p class="meta">Ngành Công nghệ thông tin | Sinh viên năm cuối</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kỹ năng chuyên môn</h2>
+    <!-- Giữ lại những kỹ năng bạn thực sự nắm vững. -->
+    <dl class="skills">
+      <dt>Kiểm thử thủ công</dt><dd>Kiểm thử chức năng, kiểm thử hộp đen, kiểm thử hệ thống; kiến thức cơ bản về kiểm thử hồi quy.</dd>
+      <dt>Tài liệu kiểm thử</dt><dd>Thiết kế test case, thực thi kiểm thử, ghi nhận lỗi và tổng hợp kết quả kiểm thử.</dd>
+      <dt>Kiến thức nền tảng</dt><dd>SDLC, STLC, phân tích yêu cầu; kiến thức cơ bản về kiểm thử đơn vị và kiểm thử tích hợp.</dd>
+      <dt>Cơ sở dữ liệu</dt><dd>MySQL, SQL Server, Firebase</dd>
+      <dt>Lập trình</dt><dd>PHP, JavaScript, Python, HTML, CSS</dd>
+      <dt>Công cụ</dt><dd>Excel, GitHub, Visual Studio Code, XAMPP</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Dự án học tập</h2>
+    <div class="entry">
+      <div class="entry-heading"><h3>Viet Duc Pharmacy – Website bán thuốc</h3></div>
+      <p class="meta">PHP, MySQL, HTML, CSS, JavaScript</p>
+      <ul>
+        <li>Thiết kế và thực thi test case cho các chức năng xem sản phẩm, giỏ hàng, thanh toán, tra cứu đơn hàng và quản trị.</li>
+        <li>Kiểm thử thanh toán COD, chuyển khoản, tra cứu đơn hàng và chat trực tiếp; đạt 4/4 kịch bản kiểm thử nghiệp vụ trên môi trường QA.</li>
+        <li>Ghi nhận kết quả kiểm thử bằng Excel và sử dụng cơ sở dữ liệu MySQL riêng để kiểm tra luồng nghiệp vụ.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-heading"><h3>Thủ Công Việt – Website bán đồ thủ công mỹ nghệ</h3></div>
+      <p class="meta">PHP, MySQL, HTML, CSS, JavaScript</p>
+      <ul>
+        <li>Kiểm tra chức năng hiển thị sản phẩm, đồng bộ giỏ hàng, tra cứu đơn hàng và đăng nhập.</li>
+        <li>Phân tích các lỗi liên quan đến phiên đăng nhập, tra cứu đơn hàng và giỏ hàng.</li>
+        <li>Tham gia khắc phục lỗi và cải thiện giao diện thông báo, hỗ trợ khách hàng trực tuyến.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-heading"><h3>Ứng dụng quản lý quán Café</h3></div>
+      <p class="meta">Python, PyQt6, MySQL</p>
+      <ul>
+        <li>Tham gia xây dựng ứng dụng quản lý bàn, gọi món, thanh toán và kho nguyên liệu.</li>
+        <li>Phân tích yêu cầu nghiệp vụ và mô hình hóa luồng xử lý bằng sơ đồ UML.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kỹ năng mềm</h2>
+    <p>Cẩn thận, chú ý đến chi tiết, tư duy phân tích, giải quyết vấn đề, làm việc nhóm và chủ động học hỏi.</p>
+  </section>
+</main>
+</body>
+</html>
